@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-image: url("../img/welcome.jpg");
+  background-size: cover;
+  color: white;
+  text-align: center;
+  font-family: serif;
+}
+
+a {
+  display: inline-block;
+  background-color: #7b68c8;
+  color: white;
+  padding: 8px 40px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+
+}
+
+.bas {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+.titre {
+  position: absolute;
+  top: 25%;
+  width: 100%;
+  font-size: 90px;
+  font-family: cursive;
+  font-weight: normal;
+}
+
+.centre {
+  position: absolute;
+  top: 65%;
+  width: 100%;
+}
+
+.titre2 {
+  position: absolute;
+  top: 8%;
+  width: 100%;
+  font-size: 30px;
+}
+
+.centre2 {
+  position: absolute;
+  top: 25%;
+  width: 100%;
+}
+
+.centre2 a {
+  width: 120px;
+  font-weight: bold;
+}
+
+a:hover {
+  background-color: #a99be8;
+  
+}
+
+
